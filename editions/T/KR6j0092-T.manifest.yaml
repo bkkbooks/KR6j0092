@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0092/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0092/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿閦如來念誦供養法
+  identifiers:
+    krp: KR6j0092
+    cbeta: T19n0921
+    cbeta_old_id: T19n0921
+    authorityid: CA0000003
+    json_key: T0921
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0921.xml
+    old_id: T19n0921
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0092_000-T.yaml, hash: 'sha256:5ad0067f784d567f4d007bc8887a947239129b8ac534386d1b3c5ef9f32c6b65'}
+  - {seq: 1, filename: KR6j0092_001-T.yaml, hash: 'sha256:a5e28ac776451a2189537d58d921fca9f99d60cdf635f1e8692d48cab5f7c739'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0092_000-T.markers.yaml, hash: 'sha256:0967efd8cf5ce16c48817940b7a4845d087f39b65b20ca9795b3480b61969e84'}
+  - {seq: 1, role: markers, filename: assets/KR6j0092_001-T.markers.yaml, hash: 'sha256:c684d8e64060b31bf1677395fa3f0f99b4e1dce5b7a190bde65804b463cb0a9c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0092_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4446
+  label: 阿閦如來念誦供養法一卷
+  type: juan
+  level: 1
+hash: sha256:f96a1cd31aaea1852472227619bbcd35ea4600d3a30f85416c3f39b4efd22c1e

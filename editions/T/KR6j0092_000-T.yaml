@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0092/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿閦如來念誦供養法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0921.xml
+    old_id: T19n0921
+hash: sha256:5ad0067f784d567f4d007bc8887a947239129b8ac534386d1b3c5ef9f32c6b65
