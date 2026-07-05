@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0092_000.yaml, hash: 'sha256:5ad0067f784d567f4d007bc8887a947239129b8ac534386d1b3c5ef9f32c6b65'}
-  - {seq: 1, filename: KR6j0092_001.yaml, hash: 'sha256:2217be979068f5d522aad69acb15197f598b83de17a49fb28a831706cbcbfb8e'}
+  - {seq: 1, filename: KR6j0092_001.yaml, hash: 'sha256:a5e28ac776451a2189537d58d921fca9f99d60cdf635f1e8692d48cab5f7c739'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0092_001.markers.yaml, hash: 'sha256:3f22730ba43d784b5a4cf09940adbb70f6d94f19a14061358c7168724fb9539e'}
+  - {seq: 0, role: markers, filename: assets/KR6j0092_000.markers.yaml, hash: 'sha256:86dca6913f41e7f05c28afcc5ed5361e18076fc4a3578b98eddd53503176bfea'}
+  - {seq: 1, role: markers, filename: assets/KR6j0092_001.markers.yaml, hash: 'sha256:f61e94dc0e54f8bbde0eb8d678cc4c946a8d130936dcb9e7e0eea2f2577cb44d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 阿閦如來念誦供養法一卷
   type: juan
   level: 1
-hash: sha256:eba01b8235cb0fd7b9c3dbd8b31392655ae719ae845e1d750571dd88862a9187
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b7198e72426b8e588b6b420183f10f2a024b4c189a3ed0bf01f7243fafe68049
