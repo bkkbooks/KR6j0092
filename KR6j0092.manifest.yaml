@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0092/v1
 canonical_location: https://kanripo.org/bkk/KR6j0092/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 阿閦如來念誦供養法
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0092_000.yaml, hash: 'sha256:5ad0067f784d567f4d007bc8887a947239129b8ac534386d1b3c5ef9f32c6b65'}
-  - {seq: 1, filename: KR6j0092_001.yaml, hash: 'sha256:a5e28ac776451a2189537d58d921fca9f99d60cdf635f1e8692d48cab5f7c739'}
+  - {seq: 1, filename: KR6j0092_001.yaml, hash: 'sha256:d0712b12399e066243902ed5aaf8be1c9c2ecea58e19950a39a65406ab4297c0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0092_000.markers.yaml, hash: 'sha256:86dca6913f41e7f05c28afcc5ed5361e18076fc4a3578b98eddd53503176bfea'}
-  - {seq: 1, role: markers, filename: assets/KR6j0092_001.markers.yaml, hash: 'sha256:f61e94dc0e54f8bbde0eb8d678cc4c946a8d130936dcb9e7e0eea2f2577cb44d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0092_001.markers.yaml, hash: 'sha256:282cbcaf8236be44faafeb3afaccc76c64927fb5902c9c17883c058482474bb3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 阿閦如來念誦供養法一卷
   type: juan
   level: 1
-hash: sha256:b7198e72426b8e588b6b420183f10f2a024b4c189a3ed0bf01f7243fafe68049
+hash: sha256:f80c7d8a6ea0a6f8e578d01472c7100eca6d4da4f35946e4c5240de97b8275f9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
